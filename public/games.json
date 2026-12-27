@@ -13,17 +13,6 @@
       "iframe": "<iframe src=\"https://w8.snokido.com/games/flash/ruffle2.html?g=candy-crush/game&v=270225\" title=\"Candy Crush Saga\" referrerpolicy=\"no-referrer\" allow=\"fullscreen; autoplay\" scrolling=\"no\" allowfullscreen=\"\"></iframe>"
     },
     {
-      "id": "candy-crush-facebook",
-      "title": "Candy Crush (Facebook)",
-      "category": "Puzzle",
-      "controls": "Mouse Click or Touch Swipe",
-      "description": "Play the Facebook edition of Candy Crush. Facebook sign-in is required.",
-      "thumbnail": "https://www.gamespot.com/a/uploads/scale_tiny/mig/0/3/8/0/2230380-candy_crush.png",
-      "thumbnailFit": "contain",
-      "iframe": "https://www.facebook.com/gaming/play/210831918949520/?source=www_homepage_shortcut",
-      "openInNewTab": true
-    },
-    {
       "id": "geometry-dash",
       "title": "Geometry Dash",
       "category": "Arcade",
